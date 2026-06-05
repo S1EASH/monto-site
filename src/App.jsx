@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { motion } from "framer-motion";
 import {
   Trophy,
   Users,
@@ -387,19 +388,19 @@ export default function App() {
         </div>
       </section>
 
-      <section id="about" className="scroll-mt-32 relative z-10 mx-auto max-w-7xl px-6 py-24">
-        <SectionTitle
-          eyebrow={t.aboutEyebrow}
-          title={t.aboutTitle}
-          text={t.aboutText}
-        />
+<section id="about" className="scroll-mt-32 relative z-10 mx-auto max-w-7xl px-6 py-24">
+  <SectionTitle
+    eyebrow={t.aboutEyebrow}
+    title={t.aboutTitle}
+    text={t.aboutText}
+  />
 
-        <div className="grid gap-5 md:grid-cols-3">
-          <Feature icon={Users} title={t.communityTitle} text={t.communityText} />
-          <Feature icon={TrendingUp} title={t.growthTitle} text={t.growthText} />
-          <Feature icon={MessageCircle} title={t.mediaTitle} text={t.mediaText} />
-        </div>
-      </section>
+  <div className="grid gap-5 md:grid-cols-3">
+    <Feature icon={Users} title={t.communityTitle} text={t.communityText} />
+    <Feature icon={TrendingUp} title={t.growthTitle} text={t.growthText} />
+    <Feature icon={MessageCircle} title={t.mediaTitle} text={t.mediaText} />
+  </div>
+</section>
 
       <section id="players" className="scroll-mt-40 relative z-10 mx-auto max-w-7xl px-6 py-24">
         <div className="grid items-center gap-10 rounded-[2rem] border border-white/10 bg-white/[0.04] p-7 shadow-2xl shadow-black/20 backdrop-blur md:grid-cols-2 md:p-10">
